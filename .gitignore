@@ -1,0 +1,16 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# IDE
+.vscode/
+
+# Generated vector database
+chroma_db/
+
+# Temporary files
+*.log
+.DS_Store
